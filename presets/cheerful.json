@@ -1,0 +1,14 @@
+{
+ "name": "cheerful",
+ "label": "Cheerful",
+ "description": "Open and lively: smiles come and go, livelier head, brows up when engaged.",
+ "personality": {
+  "extraversion": 0.8,
+  "stability": 0.6
+ },
+ "mood": {
+  "arousal": 0.55,
+  "valence": 0.85
+ },
+ "ambient": 0.9
+}

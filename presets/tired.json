@@ -1,0 +1,24 @@
+{
+ "name": "tired",
+ "label": "Tired",
+ "description": "Heavy lids, slow breathing, long absent stretches, slow head.",
+ "personality": {
+  "extraversion": 0.3,
+  "stability": 0.7
+ },
+ "mood": {
+  "arousal": 0.05,
+  "valence": 0.4
+ },
+ "breath": {
+  "bpm": 11.0,
+  "sigh": 0.12
+ },
+ "gaze": {
+  "wander": 0.5
+ },
+ "ambient": 0.6,
+ "scale": {
+  "head": 0.8
+ }
+}

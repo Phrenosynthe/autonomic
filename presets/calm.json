@@ -1,0 +1,17 @@
+{
+ "name": "calm",
+ "label": "Calm",
+ "description": "Settled and slow: long fixations, few blinks, small body motion.",
+ "personality": {
+  "extraversion": 0.4,
+  "stability": 0.85
+ },
+ "mood": {
+  "arousal": 0.15,
+  "valence": 0.6
+ },
+ "ambient": 0.5,
+ "scale": {
+  "tics": 0.5
+ }
+}

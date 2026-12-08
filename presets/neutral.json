@@ -1,0 +1,13 @@
+{
+ "name": "neutral",
+ "label": "Neutral",
+ "description": "An ordinary, relaxed person standing or sitting.",
+ "personality": {
+  "extraversion": 0.5,
+  "stability": 0.6
+ },
+ "mood": {
+  "arousal": 0.3,
+  "valence": 0.5
+ }
+}
