@@ -1,0 +1,21 @@
+{
+ "name": "nervous",
+ "label": "Nervous",
+ "description": "Restless: frequent glances away, quicker breathing and blinks, fidgets, worried brows.",
+ "personality": {
+  "extraversion": 0.35,
+  "stability": 0.2
+ },
+ "mood": {
+  "arousal": 0.7,
+  "valence": 0.3
+ },
+ "ambient": 1.1,
+ "gaze": {
+  "wander": 0.6
+ },
+ "scale": {
+  "tics": 1.4,
+  "arms": 1.3
+ }
+}

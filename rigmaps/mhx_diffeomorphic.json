@@ -1,0 +1,336 @@
+{
+ "name": "mhx_diffeomorphic",
+ "label": "MHX (Diffeomorphic, Daz Genesis 8/9)",
+ "notes": "The MHX rig Diffeomorphic builds for Daz characters, with FACS face controls. Eyes through the gaze target (gaze, gaze.L/R) when the MHX gaze is on (MhaGaze), else straight on the eye bones; legs planted with the MHX leg IK while the layer moves the pelvis; fingers through the MHX finger curl controls when MhaFingerControl is on, else per phalanx; breathing also through the RibcageSize / MassUpperTorso / StomachDepth body morphs when loaded.",
+ "detect": {
+  "bones": [
+   "hip",
+   "chest",
+   "chest-1",
+   "neck",
+   "head",
+   "gaze",
+   "clavicle.L",
+   "upper_arm.fk.L",
+   "forearm.fk.L",
+   "foot.ik.L"
+  ]
+ },
+ "bones": {
+  "hips": "hip",
+  "hips_rot": "hip",
+  "spine": "spine-1|spine",
+  "chest": "chest",
+  "neck": "neck",
+  "head": "head",
+  "shoulder_l": "clavicle.L",
+  "shoulder_r": "clavicle.R",
+  "upper_arm_l": "upper_arm.fk.L",
+  "upper_arm_r": "upper_arm.fk.R",
+  "forearm_l": "forearm.fk.L",
+  "forearm_r": "forearm.fk.R",
+  "hand_l": "hand.fk.L",
+  "hand_r": "hand.fk.R",
+  "thigh_l": "thigh.fk.L",
+  "thigh_r": "thigh.fk.R",
+  "foot_ik_l": "foot.ik.L",
+  "foot_ik_r": "foot.ik.R",
+  "eye_target": "gaze",
+  "eye_target_l": "gaze.L",
+  "eye_target_r": "gaze.R",
+  "eye_l": "eye.L",
+  "eye_r": "eye.R",
+  "finger_ctrl_l": "fingers.L",
+  "finger_ctrl_r": "fingers.R",
+  "thumb_ctrl_l": "thumb.L",
+  "thumb_ctrl_r": "thumb.R",
+  "index1_l": "f_index.01.L",
+  "index1_r": "f_index.01.R",
+  "pinky1_l": "f_pinky.01.L",
+  "pinky1_r": "f_pinky.01.R",
+  "index2_l": "f_index.02.L",
+  "index3_l": "f_index.03.L",
+  "middle1_l": "f_middle.01.L",
+  "middle2_l": "f_middle.02.L",
+  "middle3_l": "f_middle.03.L",
+  "ring1_l": "f_ring.01.L",
+  "ring2_l": "f_ring.02.L",
+  "ring3_l": "f_ring.03.L",
+  "pinky2_l": "f_pinky.02.L",
+  "pinky3_l": "f_pinky.03.L",
+  "thumb1_l": "thumb.01.L",
+  "thumb2_l": "thumb.02.L",
+  "thumb3_l": "thumb.03.L",
+  "index2_r": "f_index.02.R",
+  "index3_r": "f_index.03.R",
+  "middle1_r": "f_middle.01.R",
+  "middle2_r": "f_middle.02.R",
+  "middle3_r": "f_middle.03.R",
+  "ring1_r": "f_ring.01.R",
+  "ring2_r": "f_ring.02.R",
+  "ring3_r": "f_ring.03.R",
+  "pinky2_r": "f_pinky.02.R",
+  "pinky3_r": "f_pinky.03.R",
+  "thumb1_r": "thumb.01.R",
+  "thumb2_r": "thumb.02.R",
+  "thumb3_r": "thumb.03.R",
+  "hand_ik_l": "hand.ik.L",
+  "hand_ik_r": "hand.ik.R"
+ },
+ "eyes": "target",
+ "finger_controls": {
+  "axis": "x",
+  "gain": 1.0
+ },
+ "leg_ik_mhx": true,
+ "ik_fk": {
+  "arm_l": [
+   "",
+   "MhaArmIk_L",
+   "ik"
+  ],
+  "arm_r": [
+   "",
+   "MhaArmIk_R",
+   "ik"
+  ]
+ },
+ "detect_props": [
+  "facs_"
+ ],
+ "hips_translation": 1.0,
+ "face": {
+  "eyeBlinkLeft": [
+   [
+    "prop:facs_bs_EyeBlinkLeft",
+    1
+   ]
+  ],
+  "eyeBlinkRight": [
+   [
+    "prop:facs_bs_EyeBlinkRight",
+    1
+   ]
+  ],
+  "eyeSquintLeft": [
+   [
+    "prop:facs_ctrl_EyesSquint",
+    0.5
+   ]
+  ],
+  "eyeSquintRight": [
+   [
+    "prop:facs_ctrl_EyesSquint",
+    0.5
+   ]
+  ],
+  "eyeWideLeft": [
+   [
+    "prop:facs_ctrl_EyeWide",
+    0.5
+   ]
+  ],
+  "eyeWideRight": [
+   [
+    "prop:facs_ctrl_EyeWide",
+    0.5
+   ]
+  ],
+  "browInnerUp": [
+   [
+    "prop:facs_ctrl_BrowInnerUp",
+    1
+   ]
+  ],
+  "browDownLeft": [
+   [
+    "prop:facs_ctrl_BrowDown",
+    0.5
+   ]
+  ],
+  "browDownRight": [
+   [
+    "prop:facs_ctrl_BrowDown",
+    0.5
+   ]
+  ],
+  "browOuterUpLeft": [
+   [
+    "prop:facs_ctrl_BrowUp",
+    0.5
+   ]
+  ],
+  "browOuterUpRight": [
+   [
+    "prop:facs_ctrl_BrowUp",
+    0.5
+   ]
+  ],
+  "cheekSquintLeft": [
+   [
+    "prop:facs_ctrl_CheekSquint",
+    0.5
+   ]
+  ],
+  "cheekSquintRight": [
+   [
+    "prop:facs_ctrl_CheekSquint",
+    0.5
+   ]
+  ],
+  "mouthSmileLeft": [
+   [
+    "prop:facs_bs_MouthSmileLeft",
+    1
+   ]
+  ],
+  "mouthSmileRight": [
+   [
+    "prop:facs_bs_MouthSmileRight",
+    1
+   ]
+  ],
+  "mouthFrownLeft": [
+   [
+    "prop:facs_ctrl_MouthFrown",
+    0.5
+   ]
+  ],
+  "mouthFrownRight": [
+   [
+    "prop:facs_ctrl_MouthFrown",
+    0.5
+   ]
+  ],
+  "mouthPressLeft": [
+   [
+    "prop:facs_ctrl_MouthPress",
+    0.5
+   ]
+  ],
+  "mouthPressRight": [
+   [
+    "prop:facs_ctrl_MouthPress",
+    0.5
+   ]
+  ],
+  "mouthPucker": [
+   [
+    "prop:facs_ctrl_MouthPucker",
+    1
+   ]
+  ],
+  "noseSneerLeft": [
+   [
+    "prop:facs_ctrl_NoseSneer",
+    0.5
+   ]
+  ],
+  "noseSneerRight": [
+   [
+    "prop:facs_ctrl_NoseSneer",
+    0.5
+   ]
+  ],
+  "mouthStretchLeft": [
+   [
+    "prop:facs_ctrl_MouthStretch",
+    0.5
+   ]
+  ],
+  "mouthStretchRight": [
+   [
+    "prop:facs_ctrl_MouthStretch",
+    0.5
+   ]
+  ],
+  "mouthRollLower": [
+   [
+    "prop:facs_ctrl_MouthRollLower",
+    1
+   ]
+  ],
+  "jawOpen": [
+   [
+    "prop:facs_bs_JawOpen",
+    1
+   ]
+  ],
+  "nasalFlare": [
+   [
+    "prop:facs_ctrl_NasalFlare",
+    1
+   ]
+  ],
+  "neckSwallow": [
+   [
+    "prop:facs_ctrl_NeckSwallow",
+    1
+   ]
+  ],
+  "breathChest": [
+   [
+    "prop:body_bs_RibcageSize",
+    1
+   ],
+   [
+    "prop:body_bs_MassUpperTorso",
+    0.57
+   ]
+  ],
+  "breathBelly": [
+   [
+    "prop:body_bs_StomachDepth",
+    1
+   ]
+  ]
+ },
+ "leg_ik": {
+  "foot_ik": [
+   "foot.ik.L",
+   "foot.ik.R"
+  ],
+  "foot": [
+   "foot.L",
+   "foot.R"
+  ],
+  "foot_inv_ik": [
+   "foot.inv.ik.L",
+   "foot.inv.ik.R"
+  ],
+  "thigh_ik": [
+   "thigh.ik.L",
+   "thigh.ik.R"
+  ],
+  "thigh_fk": [
+   "thigh.fk.L",
+   "thigh.fk.R"
+  ],
+  "shin_ik": [
+   "shin.ik.L",
+   "shin.ik.R"
+  ],
+  "shin_fk": [
+   "shin.fk.L",
+   "shin.fk.R"
+  ],
+  "ik_props": [
+   "MhaLegIk_L",
+   "MhaLegIk_R"
+  ],
+  "stretch_props": [
+   "MhaLegStretch_L",
+   "MhaLegStretch_R"
+  ]
+ },
+ "switch_props": {
+  "gaze": [
+   "MhaGaze_L",
+   "MhaGaze_R"
+  ],
+  "finger_control": [
+   "MhaFingerControl_L",
+   "MhaFingerControl_R"
+  ]
+ }
+}

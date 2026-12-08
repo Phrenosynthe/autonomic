@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+id = "autonomic"
+version = "2.1.0"
+name = "Autonomic"
+tagline = "Involuntary life for animation: breathing, gaze, blinks, sway"
+maintainer = "Phrenosynthe"
+type = "add-on"
+tags = ["Animation", "Rigging"]
+
+blender_version_min = "5.1.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Load and save character settings (.json)"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "/media/", "/tests/", "*.zip"]

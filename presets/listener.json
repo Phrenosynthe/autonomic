@@ -1,0 +1,17 @@
+{
+ "name": "listener",
+ "label": "Attentive listener",
+ "description": "Holds the gaze on the speaker, nods rarely, little fidgeting.",
+ "personality": {
+  "extraversion": 0.5,
+  "stability": 0.7
+ },
+ "mood": {
+  "arousal": 0.45,
+  "valence": 0.6
+ },
+ "gaze": {
+  "wander": 0.1
+ },
+ "ambient": 0.6
+}

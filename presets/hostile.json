@@ -1,0 +1,23 @@
+{
+ "name": "hostile",
+ "label": "Hostile",
+ "description": "Hard stare, few blinks, lowered brows, very still head.",
+ "personality": {
+  "extraversion": 0.6,
+  "stability": 0.8
+ },
+ "mood": {
+  "arousal": 0.65,
+  "valence": 0.15
+ },
+ "gaze": {
+  "wander": 0.0
+ },
+ "blink": {
+  "rate": 8.0
+ },
+ "ambient": 0.5,
+ "scale": {
+  "head": 0.7
+ }
+}
