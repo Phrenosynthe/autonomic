@@ -30,7 +30,8 @@ the agent at this README and `docs/CAVEATS.md`.
 
 ## Install
 
-Blender 5.1 or newer: **Edit > Preferences > Get Extensions > Install from Disk**, then pick `autonomic-2.1.0.zip`.
+Blender 5.1 or newer: **Edit > Preferences > Get Extensions > Install from Disk**, then pick the
+`autonomic-<version>.zip` from the [Releases page](https://github.com/Phrenosynthe/autonomic/releases).
 The panel is in **3D Viewport > Sidebar (N) > Autonomic**.
 
 ## Use
